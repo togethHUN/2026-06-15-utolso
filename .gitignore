@@ -1,0 +1,4 @@
+/podor/target
+/podor/*.sqlite
+*.sqlite
+/podor/database

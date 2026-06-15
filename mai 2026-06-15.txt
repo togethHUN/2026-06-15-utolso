@@ -1,0 +1,10 @@
+
+
+2026-06-15    utolsó nap
+
+
+
+podor/
+    Maven
+    Sqlite
+    Mariadb
